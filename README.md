@@ -1,2 +1,2 @@
-# Langchain
+# LangChain
 develop Langchain
